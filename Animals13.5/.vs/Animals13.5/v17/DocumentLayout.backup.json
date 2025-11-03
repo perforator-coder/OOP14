@@ -1,0 +1,126 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\\u0410\u0440\u0431\u0443\u0437\\source\\repos\\Animals13.5\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{77074293-4E9D-4F7D-9203-1A3F46CB7181}|Animals13.5\\Animals13.5.csproj|c:\\users\\\u0430\u0440\u0431\u0443\u0437\\source\\repos\\animals13.5\\animals13.5\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{77074293-4E9D-4F7D-9203-1A3F46CB7181}|Animals13.5\\Animals13.5.csproj|solutionrelative:animals13.5\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{77074293-4E9D-4F7D-9203-1A3F46CB7181}|Animals13.5\\Animals13.5.csproj|c:\\users\\\u0430\u0440\u0431\u0443\u0437\\source\\repos\\animals13.5\\animals13.5\\bird.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{77074293-4E9D-4F7D-9203-1A3F46CB7181}|Animals13.5\\Animals13.5.csproj|solutionrelative:animals13.5\\bird.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{77074293-4E9D-4F7D-9203-1A3F46CB7181}|Animals13.5\\Animals13.5.csproj|c:\\users\\\u0430\u0440\u0431\u0443\u0437\\source\\repos\\animals13.5\\animals13.5\\fish.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{77074293-4E9D-4F7D-9203-1A3F46CB7181}|Animals13.5\\Animals13.5.csproj|solutionrelative:animals13.5\\fish.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{77074293-4E9D-4F7D-9203-1A3F46CB7181}|Animals13.5\\Animals13.5.csproj|c:\\users\\\u0430\u0440\u0431\u0443\u0437\\source\\repos\\animals13.5\\animals13.5\\namal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{77074293-4E9D-4F7D-9203-1A3F46CB7181}|Animals13.5\\Animals13.5.csproj|solutionrelative:animals13.5\\namal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{77074293-4E9D-4F7D-9203-1A3F46CB7181}|Animals13.5\\Animals13.5.csproj|c:\\users\\\u0430\u0440\u0431\u0443\u0437\\source\\repos\\animals13.5\\animals13.5\\reptil.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{77074293-4E9D-4F7D-9203-1A3F46CB7181}|Animals13.5\\Animals13.5.csproj|solutionrelative:animals13.5\\reptil.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{77074293-4E9D-4F7D-9203-1A3F46CB7181}|Animals13.5\\Animals13.5.csproj|c:\\users\\\u0430\u0440\u0431\u0443\u0437\\source\\repos\\animals13.5\\animals13.5\\animal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{77074293-4E9D-4F7D-9203-1A3F46CB7181}|Animals13.5\\Animals13.5.csproj|solutionrelative:animals13.5\\animal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Fish.cs",
+              "DocumentMoniker": "C:\\Users\\\u0410\u0440\u0431\u0443\u0437\\source\\repos\\Animals13.5\\Animals13.5\\Fish.cs",
+              "RelativeDocumentMoniker": "Animals13.5\\Fish.cs",
+              "ToolTip": "C:\\Users\\\u0410\u0440\u0431\u0443\u0437\\source\\repos\\Animals13.5\\Animals13.5\\Fish.cs",
+              "RelativeToolTip": "Animals13.5\\Fish.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAQwCsAAACPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-03T05:54:46.204Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Reptil.cs",
+              "DocumentMoniker": "C:\\Users\\\u0410\u0440\u0431\u0443\u0437\\source\\repos\\Animals13.5\\Animals13.5\\Reptil.cs",
+              "RelativeDocumentMoniker": "Animals13.5\\Reptil.cs",
+              "ToolTip": "C:\\Users\\\u0410\u0440\u0431\u0443\u0437\\source\\repos\\Animals13.5\\Animals13.5\\Reptil.cs",
+              "RelativeToolTip": "Animals13.5\\Reptil.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAACyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-03T05:50:26.022Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Bird.cs",
+              "DocumentMoniker": "C:\\Users\\\u0410\u0440\u0431\u0443\u0437\\source\\repos\\Animals13.5\\Animals13.5\\Bird.cs",
+              "RelativeDocumentMoniker": "Animals13.5\\Bird.cs",
+              "ToolTip": "C:\\Users\\\u0410\u0440\u0431\u0443\u0437\\source\\repos\\Animals13.5\\Animals13.5\\Bird.cs",
+              "RelativeToolTip": "Animals13.5\\Bird.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAgwDAAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-03T05:42:31.994Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\\u0410\u0440\u0431\u0443\u0437\\source\\repos\\Animals13.5\\Animals13.5\\Program.cs",
+              "RelativeDocumentMoniker": "Animals13.5\\Program.cs",
+              "ToolTip": "C:\\Users\\\u0410\u0440\u0431\u0443\u0437\\source\\repos\\Animals13.5\\Animals13.5\\Program.cs*",
+              "RelativeToolTip": "Animals13.5\\Program.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAC/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-03T05:22:38.528Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Namal.cs",
+              "DocumentMoniker": "C:\\Users\\\u0410\u0440\u0431\u0443\u0437\\source\\repos\\Animals13.5\\Animals13.5\\Namal.cs",
+              "RelativeDocumentMoniker": "Animals13.5\\Namal.cs",
+              "ToolTip": "C:\\Users\\\u0410\u0440\u0431\u0443\u0437\\source\\repos\\Animals13.5\\Animals13.5\\Namal.cs",
+              "RelativeToolTip": "Animals13.5\\Namal.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAowCwAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-03T05:30:59.942Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Animal.cs",
+              "DocumentMoniker": "C:\\Users\\\u0410\u0440\u0431\u0443\u0437\\source\\repos\\Animals13.5\\Animals13.5\\Animal.cs",
+              "RelativeDocumentMoniker": "Animals13.5\\Animal.cs",
+              "ToolTip": "C:\\Users\\\u0410\u0440\u0431\u0443\u0437\\source\\repos\\Animals13.5\\Animals13.5\\Animal.cs",
+              "RelativeToolTip": "Animals13.5\\Animal.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB4AAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-03T05:22:58.594Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+C:\Users\Арбуз\source\repos\Animals13.5\Animals13.5\bin\Debug\Animals13.5.exe.config
+C:\Users\Арбуз\source\repos\Animals13.5\Animals13.5\bin\Debug\Animals13.5.exe
+C:\Users\Арбуз\source\repos\Animals13.5\Animals13.5\bin\Debug\Animals13.5.pdb
+C:\Users\Арбуз\source\repos\Animals13.5\Animals13.5\obj\Debug\Animals13.5.csproj.AssemblyReference.cache
+C:\Users\Арбуз\source\repos\Animals13.5\Animals13.5\obj\Debug\Animals13.5.csproj.CoreCompileInputs.cache
+C:\Users\Арбуз\source\repos\Animals13.5\Animals13.5\obj\Debug\Animals13.5.exe
+C:\Users\Арбуз\source\repos\Animals13.5\Animals13.5\obj\Debug\Animals13.5.pdb
+C:\Users\Арбуз\source\repos\Animals13.5\Animals13.5\obj\Debug\Animals13.5.exe.config
