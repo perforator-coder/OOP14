@@ -1,0 +1,8 @@
+C:\Users\Арбуз\source\repos\library13.3\library13.3\bin\Debug\library13.3.exe.config
+C:\Users\Арбуз\source\repos\library13.3\library13.3\bin\Debug\library13.3.exe
+C:\Users\Арбуз\source\repos\library13.3\library13.3\bin\Debug\library13.3.pdb
+C:\Users\Арбуз\source\repos\library13.3\library13.3\obj\Debug\library13.3.csproj.AssemblyReference.cache
+C:\Users\Арбуз\source\repos\library13.3\library13.3\obj\Debug\library13.3.csproj.CoreCompileInputs.cache
+C:\Users\Арбуз\source\repos\library13.3\library13.3\obj\Debug\library13.3.exe
+C:\Users\Арбуз\source\repos\library13.3\library13.3\obj\Debug\library13.3.pdb
+C:\Users\Арбуз\source\repos\library13.3\library13.3\obj\Debug\library13.3.exe.config

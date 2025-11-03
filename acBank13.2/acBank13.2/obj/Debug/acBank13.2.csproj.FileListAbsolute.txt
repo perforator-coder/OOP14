@@ -1,0 +1,8 @@
+C:\Users\Арбуз\source\repos\acBank13.2\acBank13.2\bin\Debug\acBank13.2.exe.config
+C:\Users\Арбуз\source\repos\acBank13.2\acBank13.2\bin\Debug\acBank13.2.exe
+C:\Users\Арбуз\source\repos\acBank13.2\acBank13.2\bin\Debug\acBank13.2.pdb
+C:\Users\Арбуз\source\repos\acBank13.2\acBank13.2\obj\Debug\acBank13.2.csproj.AssemblyReference.cache
+C:\Users\Арбуз\source\repos\acBank13.2\acBank13.2\obj\Debug\acBank13.2.csproj.CoreCompileInputs.cache
+C:\Users\Арбуз\source\repos\acBank13.2\acBank13.2\obj\Debug\acBank13.2.exe
+C:\Users\Арбуз\source\repos\acBank13.2\acBank13.2\obj\Debug\acBank13.2.pdb
+C:\Users\Арбуз\source\repos\acBank13.2\acBank13.2\obj\Debug\acBank13.2.exe.config

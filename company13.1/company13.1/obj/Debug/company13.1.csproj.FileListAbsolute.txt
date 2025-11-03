@@ -1,0 +1,8 @@
+C:\Users\Арбуз\source\repos\company13.1\company13.1\bin\Debug\company13.1.exe.config
+C:\Users\Арбуз\source\repos\company13.1\company13.1\bin\Debug\company13.1.exe
+C:\Users\Арбуз\source\repos\company13.1\company13.1\bin\Debug\company13.1.pdb
+C:\Users\Арбуз\source\repos\company13.1\company13.1\obj\Debug\company13.1.csproj.AssemblyReference.cache
+C:\Users\Арбуз\source\repos\company13.1\company13.1\obj\Debug\company13.1.csproj.CoreCompileInputs.cache
+C:\Users\Арбуз\source\repos\company13.1\company13.1\obj\Debug\company13.1.exe
+C:\Users\Арбуз\source\repos\company13.1\company13.1\obj\Debug\company13.1.pdb
+C:\Users\Арбуз\source\repos\company13.1\company13.1\obj\Debug\company13.1.exe.config
